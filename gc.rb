@@ -5,13 +5,13 @@
 class Gc < Formula
   desc "GitCode CLI - Command line tool for GitCode"
   homepage "https://gitcode.com/atomgit-cli/cli"
-  version "0.18.0"
+  version "0.19.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/atomgit-cli/cli/releases/download/v0.18.0/gc_0.18.0_darwin_amd64.tar.gz"
-      sha256 "fa28063be604238a08bb16a8da784cfbb18168a6fc5bfaca9eab95587a7a0def"
+      url "https://github.com/atomgit-cli/cli/releases/download/v0.19.0/gc_0.19.0_darwin_amd64.tar.gz"
+      sha256 "ecef29c9733dde523506754db112fd1813764281ff421055b2a4f6ad18440849"
 
       define_method(:install) do
         bin.install "gc"
@@ -22,8 +22,8 @@ class Gc < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/atomgit-cli/cli/releases/download/v0.18.0/gc_0.18.0_darwin_arm64.tar.gz"
-      sha256 "693e4c933d9f61532011a27d1234ec777f29425d4184c7b531cc7edae63522e3"
+      url "https://github.com/atomgit-cli/cli/releases/download/v0.19.0/gc_0.19.0_darwin_arm64.tar.gz"
+      sha256 "b71a0b2fff0367a959d800c918d9f8c7ef15d1da9cdb54a73e250141f2d23fa5"
 
       define_method(:install) do
         bin.install "gc"
@@ -37,8 +37,8 @@ class Gc < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/atomgit-cli/cli/releases/download/v0.18.0/gc_0.18.0_linux_amd64.tar.gz"
-      sha256 "8c5944b8c1ea0708eae704360ae9fca0b09f0a863308f65ecb47adb309c344b9"
+      url "https://github.com/atomgit-cli/cli/releases/download/v0.19.0/gc_0.19.0_linux_amd64.tar.gz"
+      sha256 "5de47d78f35c0351f4e33b95ddf204ec7dc2c790eb123bee17542cf71a5bbf04"
       define_method(:install) do
         bin.install "gc"
         bin.install_symlink "gc" => "gitcode"
@@ -48,8 +48,8 @@ class Gc < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/atomgit-cli/cli/releases/download/v0.18.0/gc_0.18.0_linux_arm64.tar.gz"
-      sha256 "b393de72624a40f336ab4110e8950e165c3a058ff1567630a55ebee18d9da80b"
+      url "https://github.com/atomgit-cli/cli/releases/download/v0.19.0/gc_0.19.0_linux_arm64.tar.gz"
+      sha256 "9a32aafa2d013dc650c3a38bd0a1eac168b71748e0d22278c577398e295e7bb7"
       define_method(:install) do
         bin.install "gc"
         bin.install_symlink "gc" => "gitcode"
